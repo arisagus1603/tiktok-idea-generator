@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>TikTok Idea Generator</title>
+  <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+  <div class="wrap">
+    <h1>Generator Ide Konten TikTok (berdasarkan niche)</h1>
+    <p class="sub">Isi yang kamu mau → klik Generate → langsung keluar ide + skrip + hashtag.</p>
+
+    <div class="card">
+      <div class="grid">
+        <label>
+          Niche (wajib)
+          <input id="niche" placeholder="contoh: parfum / anggrek / skincare / pancing" />
+        </label>
+
+        <label>
+          Target audiens (opsional)
+          <input id="audience" placeholder="contoh: cowok 20-35 / pemula / ibu rumah tangga" />
+        </label>
+
+        <label>
+          Goal (opsional)
+          <input id="goal" placeholder="contoh: naikin penjualan / naikin views / edukasi" />
+        </label>
+
+        <label>
+          Tone (opsional)
+          <input id="tone" placeholder="contoh: santai / tegas / lucu / serius" />
+        </label>
+
+        <label>
+          Jumlah ide (1–50)
+          <input id="count" type="number" value="20" min="1" max="50" />
+        </label>
+      </div>
+
+      <div class="actions">
+        <button id="btn">Generate</button>
+        <button id="copyAll" class="secondary" disabled>Copy Semua</button>
+      </div>
+
+      <div id="error" class="error"></div>
+    </div>
+
+    <div id="result"></div>
+  </div>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>
